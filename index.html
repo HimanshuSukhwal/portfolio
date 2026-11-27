@@ -71,6 +71,27 @@
     margin-bottom: 18px;
   }
 
+  .bio-row {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+  .bio-row img.profile {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid var(--line);
+  }
+  .bio-row .bio-text { flex: 1; }
+  @media (max-width: 480px) {
+    .bio-row {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
   .feature-card {
     background: #fff;
     border: 1px solid var(--line);
@@ -197,7 +218,10 @@
 
   <section class="bio">
     <h2>About</h2>
-    <p>By day, I work as a Database Engineer, keeping the invisible infrastructure of the modern world running. By passion, I'm a nature and wildlife photographer, chasing fleeting moments of light and motion — in the wild, and sometimes thirty-five thousand feet up. One day, I want to turn this passion into my profession, one frame at a time.</p>
+    <div class="bio-row">
+      <img class="profile" src="me-iceberg.jpg" alt="Himanshu Sukhwal">
+      <p class="bio-text">By day, I work as a Database Engineer, keeping the invisible infrastructure of the modern world running. By passion, I'm a nature and wildlife photographer, chasing fleeting moments of light and motion — in the wild, and sometimes thirty-five thousand feet up. One day, I want to turn this passion into my profession, one frame at a time.</p>
+    </div>
   </section>
 
   <section>
