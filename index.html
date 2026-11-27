@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himanshu Sukhwal — Photography Portfolio</title>
+<style>
+  :root {
+    --ink: #1c1c1c;
+    --muted: #6b6b6b;
+    --paper: #faf9f6;
+    --accent: #1d4ed8;
+    --line: #e4e1da;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header.hero {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  header.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+    margin: 4px 0 6px;
+  }
+  header.hero .role {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-bottom: 18px;
+  }
+  .awards {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 6px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 20px;
+    background: #fff;
+  }
+  .awards .tag {
+    letter-spacing: 0.12em;
+    font-size: 0.72rem;
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .awards .cats {
+    font-size: 0.95rem;
+  }
+  .awards .cats b { font-weight: 600; }
+
+  section {
+    margin-top: 48px;
+  }
+  section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+  }
+
+  .feature-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .feature-card img {
+    width: 100%;
+    display: block;
+    background: #eee;
+  }
+  .feature-card .meta {
+    padding: 20px 22px 24px;
+  }
+  .feature-card .tag {
+    letter-spacing: 0.1em;
+    font-size: 0.7rem;
+    color: var(--accent);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .feature-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    margin: 6px 0 12px;
+  }
+  .feature-card p.story {
+    color: #333;
+    font-size: 0.98rem;
+  }
+  .feature-card p.caption-credit {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 10px;
+  }
+
+  .bio p {
+    font-size: 1rem;
+    color: #2a2a2a;
+  }
+
+  .contact {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px;
+    flex-wrap: wrap;
+  }
+  .contact img.qr {
+    width: 128px;
+    height: 128px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+  }
+  .contact .details { flex: 1; min-width: 180px; }
+  .contact .details a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact .details .handle {
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+  }
+  .contact .details .note {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 6px;
+  }
+
+  .contact .details a.cta {
+    display: inline-block;
+    margin-top: 10px;
+    margin-right: 8px;
+    background: var(--accent);
+    color: #fff !important;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 56px;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>Himanshu Sukhwal</h1>
+    <div class="role">Database Engineer by profession · Nature &amp; Wildlife Photographer by passion</div>
+    <div class="awards">
+      <div class="tag">World Street Photo Awards 2026</div>
+      <div class="cats">Honorable Mention — <b>Transport</b> &amp; <b>The Decisive Moment</b></div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Featured Work</h2>
+    <div class="feature-card">
+      <!--
+        Save the award photo into this same folder as:
+        ~/portfolio/images/a-blink-above-the-sea.jpg
+        (export/save the image from your phone, AirDrop it over, drop it in that folder)
+      -->
+      <img src="images/a-blink-above-the-sea.jpg" alt="A Blink Above The Sea — plane wing above clouds with a circular rainbow and a tiny ship below">
+      <div class="meta">
+        <div class="tag">Honorable Mention · Transport &amp; The Decisive Moment</div>
+        <h3>"A Blink Above The Sea"</h3>
+        <p class="story">Flying back from Nice in September 2026, I glanced out, froze, and clicked — all in just a second. My plane's shadow sat perfectly inside a circular rainbow, a tiny ship caught in the same ring below. I'd never seen anything like it before, and in a blink, it was gone.</p>
+        <p class="caption-credit">World Street Photo Awards 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bio">
+    <h2>About</h2>
+    <p>By day, I work as a Database Engineer, keeping the invisible infrastructure of the modern world running. By passion, I'm a nature and wildlife photographer, chasing fleeting moments of light and motion — in the wild, and sometimes thirty-five thousand feet up. One day, I want to turn this passion into my profession, one frame at a time.</p>
+  </section>
+
+  <section>
+    <h2>Let's Connect</h2>
+    <div class="contact">
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fwww.instagram.com%2Fturtle_nurturer%2F" alt="QR code to Instagram profile">
+      <div class="details">
+        <div class="handle">📷 <a href="https://www.instagram.com/turtle_nurturer/" target="_blank" rel="noopener">@turtle_nurturer</a></div>
+        <div class="note">Scan for my full portfolio on Instagram</div>
+        <a class="cta" href="https://www.instagram.com/reel/DftyWhaqVcM/" target="_blank" rel="noopener">View "A Blink Above The Sea" on Instagram →</a>
+        <a class="cta" style="background:#111;" href="himanshu-sukhwal.vcf" download>⬇ Save my contact</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>World Street Photo Awards 2026 · Berlin</footer>
+
+</div>
+</body>
+</html>
