@@ -195,9 +195,11 @@
     color: var(--muted);
     font-size: 0.8rem;
   }
+
+  img { -webkit-user-drag: none; user-select: none; }
 </style>
 </head>
-<body>
+<body oncontextmenu="return false">
 <div class="wrap">
 
   <header class="hero">
@@ -217,7 +219,7 @@
         ~/portfolio/images/a-blink-above-the-sea.jpg
         (export/save the image from your phone, AirDrop it over, drop it in that folder)
       -->
-      <img src="a-blink-above-the-sea.jpg" alt="A Blink Above The Sea — plane wing above clouds with a circular rainbow and a tiny ship below">
+      <img src="a-blink-above-the-sea.jpg" alt="A Blink Above The Sea — plane wing above clouds with a circular rainbow and a tiny ship below" draggable="false">
       <div class="meta">
         <div class="tag">Honorable Mention · Transport &amp; The Decisive Moment</div>
         <h3>"A Blink Above The Sea"</h3>
@@ -230,7 +232,7 @@
   <section class="bio">
     <h2>About</h2>
     <div class="bio-row">
-      <img class="profile" src="My-Image.jpeg" alt="Himanshu Sukhwal">
+      <img class="profile" src="My-Image.jpeg" alt="Himanshu Sukhwal" draggable="false">
       <p class="bio-text">By day, I work as a Database Engineer, keeping the invisible infrastructure of the modern world running. By passion, I'm a nature and wildlife photographer, chasing fleeting moments of light and motion — in the wild, and sometimes thirty-five thousand feet up. One day, I want to turn this passion into my profession, one frame at a time.</p>
     </div>
   </section>
